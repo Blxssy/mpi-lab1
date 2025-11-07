@@ -1,0 +1,6 @@
+main.DSYM
+.idea
+.venv
+.clangd
+.DS_Store
+*.bin
